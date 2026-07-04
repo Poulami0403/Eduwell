@@ -1,0 +1,364 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+.header{
+    background-image: url(https://templatemo.com/templates/templatemo_573_eduwell/assets/images/header-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    top: -13px;
+}
+.main_nav{
+    width: 100%;
+    padding: 30px 0;
+}
+.navbar-brand{
+    padding-left: 30px;
+}
+.nav-link{
+    color: white;
+    font-weight: 600;
+}
+.banner{
+    margin-bottom: 100px;
+}
+.hero{
+    position: relative;
+}
+.title{
+    font-size: 68px;
+    font-weight: 900;
+}
+.subtitle{
+    font-size: 18px;
+    color: rgb(104,104,104);
+}
+em{
+    color: #dc8cdb;
+    font-style: normal;
+}
+
+.join, .msg{
+    background: linear-gradient(-145deg,
+    rgba(219,138,222,1) 0%,
+    rgba(246,191,159,1) 100%);
+
+    width: 150px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    border-radius: 10px;
+}
+.heroLeftPattern{
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    left: 0;
+    bottom: -100px;
+}
+.heroLeftPattern{
+    width: 100%;
+}
+.heroCon{
+    position: relative;
+    z-index: 3;
+}
+.heroImg img{
+    max-width: 490px;
+}
+.hero_right{
+    padding-left: 100px;
+}
+.heroRightPattern{
+    position: absolute;
+    right: 0;
+}
+.heading{
+    margin-top: 180px;
+    padding-bottom: 100px;
+}
+.serviceSub{
+    text-transform: uppercase;
+    color: rgb(104,104,104);
+}
+.servicetitle{
+    font-size: 30px;
+    font-weight: 900;
+}
+.slide_items{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.slide_items img{
+    width: 80px;
+}
+.slide_items:hover{
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+.course_heading{
+    margin-top: 180px;
+}
+.menuList{
+    border: 3px solid #dc8cdb;
+    margin-bottom: 40px;
+    padding: 10px;
+    text-align: center;
+    font-weight: 800;
+    font-size: large;
+    cursor: pointer;
+}
+.menu div.active{
+    color: #dc8cdb;
+}
+.right_section{
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+.left_img img{
+    width: 30px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.right_content{
+    padding: 40px;
+}
+.right_content h4{
+    font-size: 25px;
+    font-weight: 900;
+}
+.right_content p{
+    padding-bottom: 60px;
+}
+.subscribe{
+    padding-top: 20px;
+}
+.subscribe a{
+    color: #dc8cdb;
+}
+.tabcontent{
+    display: none;
+}
+.tabcontent.active-tab{
+    display: block;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: #dc8cdb;
+    border-radius: 50%;
+    padding: 20px;
+}
+.ad{
+    background-image: url(https://templatemo.com/templates/templatemo_573_eduwell/assets/images/cta-bg.png);
+    width: 100%;
+    background-size: cover;
+    padding: 180px 0;
+}
+
+.leftImg{
+    margin-left: 100px;
+}
+.ad_right{
+    padding-top: 30px;
+    padding-left: 100px;
+    color: white;
+}
+.ad_right h1{
+    font-size: 58px;
+    font-weight: 900;
+}
+.view{
+    background-color: white;
+    color: #dc8cdb;
+    width: 150px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+}
+.map{
+    z-index: 3;
+}
+.contact{
+    position: relative;
+    padding: 80px 0;
+}
+.contact .row{
+    position: relative;
+}
+.map{
+    position: relative;
+}
+.con{
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    position: absolute;
+    top: 30px;
+    right: 10%;
+    z-index: 10;
+    width: 500px;
+    height: 600px;
+}
+#contactForm button{
+    width: 100%;
+}
+.embed-map-frame{
+    border-radius: 10px;
+    width: fit-content;
+    height: 200px;
+}
+.form-control{
+    background-color: rgb(211, 211, 211);
+}
+.contact{
+    background-image: url(https://templatemo.com/templates/templatemo_573_eduwell/assets/images/footer-bg.png);
+    background-size: cover;
+    bottom: 100%;
+}
+.socials{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    margin-top: 380px;
+    gap: 30px;
+}
+.socials li{
+    border-radius: 50px;
+    width: 45px;
+    height: 45px;
+    background-color: #fff;
+}
+.socials a{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 13px;
+}
+.socials ion-icon{
+    color: #dc8cdb;
+}
+.copy{
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+    color: white;
+}
+
+@media(max-width:991px){
+    .title{
+        font-size: 45px;
+    }
+    .hero_right{
+        padding-left: 0;
+        text-align: center;
+    }
+    .right_section{
+        margin-left: 0;
+    }
+    .left_img img{
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+    }
+    .join{
+        margin: auto;
+    }
+    .course_heading{
+        margin-top: 100px;
+    }
+    .heroImg img{
+        width: 300px;
+    }
+    .leftImg img{
+        display: none;
+    }
+    .ad_right{
+        justify-content: center;
+        align-items: center;
+        padding-left: 3px;
+    }
+    .con{
+        position: static;
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+    }
+    .heroLeftPattern{
+        /* position: absolute; */
+        top: 5%;
+    }
+    .navbar-nav{
+        background-color: beige;
+    }
+    .nav-link{
+        color:#dc8cdb;
+    }
+    .navbar-brand{
+        padding-left: 2px;
+    }
+    .heading{
+        padding-bottom: 15px;
+    }
+    .menu{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .menuList{
+        min-width: 120px;
+        margin-bottom: 5px;
+        font-size: 12px;
+        padding: 8px;
+    }
+    .ad_right h1{
+        font-size: 40px;
+    }
+    .right_content span{
+        font-size: 15px;
+    }
+    .left_img img{
+        width: 100%;
+        height: auto;
+    }
+    .left_img{
+        max-height: 280px;
+        overflow: hidden;
+    }
+    .right_content{
+        padding: 20px;
+    }
+    .col-lg-3, .col-lg-9{
+        margin-top: 20px;
+    }
+    .right_content p {
+        padding-bottom: 20px;
+    }
+    .heading{
+        margin-top: 60px;
+    }
+}
